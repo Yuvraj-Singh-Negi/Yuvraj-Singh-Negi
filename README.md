@@ -11,7 +11,7 @@
 
 ## Open-source activity
 
-<table>
+<table align="center">
   <tr>
     <td align="center" valign="middle" width="56%">
       <a href="https://github.com/Yuvraj-Singh-Negi"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=Yuvraj-Singh-Negi&show_icons=true&hide_rank=true&bg_color=111315&title_color=c3c9d1&text_color=aeb6c0&icon_color=55baff&border_color=303438" alt="GitHub statistics including pull requests and contributions"></a>
