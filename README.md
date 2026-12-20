@@ -11,17 +11,12 @@
 
 ## Open-source activity
 
-<table align="center">
-  <tr>
-    <td align="center" valign="middle" width="56%">
-      <a href="https://github.com/Yuvraj-Singh-Negi"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=Yuvraj-Singh-Negi&show_icons=true&hide_rank=true&bg_color=111315&title_color=c3c9d1&text_color=aeb6c0&icon_color=55baff&border_color=303438" alt="GitHub statistics including pull requests and contributions"></a>
-    </td>
-    <td align="center" valign="middle" width="44%"><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuvraj-Singh-Negi&layout=compact&langs_count=8&bg_color=111315&title_color=c3c9d1&text_color=aeb6c0&border_color=303438" alt="Language distribution across repositories"></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Yuvraj-Singh-Negi"><img width="360" src="https://github-readme-stats.vercel.app/api?username=Yuvraj-Singh-Negi&show_icons=true&hide_rank=true&bg_color=111315&title_color=c3c9d1&text_color=aeb6c0&icon_color=55baff&hide_border=true" alt="GitHub statistics including pull requests and contributions"></a> &nbsp;&nbsp;&nbsp;&nbsp; <img width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuvraj-Singh-Negi&layout=compact&langs_count=8&bg_color=111315&title_color=c3c9d1&text_color=aeb6c0&hide_border=true" alt="Language distribution across repositories">
+</p>
 
 <p align="center">
-  <img width="480" src="https://streak-stats.demolab.com/?user=Yuvraj-Singh-Negi&background=111315&border=303438&stroke=303438&ring=55baff&fire=9ba5b1&currStreakLabel=55baff&sideLabels=aeb6c0&currStreakNum=aeb6c0&sideNums=aeb6c0&dates=929ba6" alt="GitHub contribution totals and streaks">
+  <img width="460" src="https://streak-stats.demolab.com/?user=Yuvraj-Singh-Negi&background=111315&hide_border=true&stroke=111315&ring=55baff&fire=9ba5b1&currStreakLabel=55baff&sideLabels=aeb6c0&currStreakNum=aeb6c0&sideNums=aeb6c0&dates=929ba6" alt="GitHub contribution totals and streaks">
 </p>
 
 ### Selected upstream pull requests
