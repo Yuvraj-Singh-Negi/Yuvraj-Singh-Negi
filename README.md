@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/observatory.svg" alt="Yuvraj Singh Negi — Developer Observatory. Full-stack development and AI systems." width="100%">
+  <img src="./assets/portfolio-banner.png" alt="Yuvraj Singh Negi — Full-stack developer and open-source contributor." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Yuvraj-Singh-Negi?tab=repositories"><img src="https://img.shields.io/badge/Explore_repositories-182842?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"></a>
-  <a href="https://github.com/Yuvraj-Singh-Negi?tab=stars"><img src="https://img.shields.io/badge/Starred_projects-263451?style=for-the-badge&logo=github&logoColor=white" alt="Starred projects"></a>
+  <a href="https://github.com/Yuvraj-Singh-Negi?tab=repositories"><img src="https://img.shields.io/badge/Explore_repositories-1b1d20?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"></a>
+  <a href="https://github.com/Yuvraj-Singh-Negi?tab=stars"><img src="https://img.shields.io/badge/Starred_projects-24272b?style=for-the-badge&logo=github&logoColor=white" alt="Starred projects"></a>
 </p>
 
 <p align="center"><strong>Open-source contributor · Full-stack developer · Systems enthusiast</strong></p>
@@ -13,12 +13,12 @@
 
 <p align="center">
   <a href="https://github.com/Yuvraj-Singh-Negi">
-    <img width="400" src="https://github-readme-stats.vercel.app/api?username=Yuvraj-Singh-Negi&show_icons=true&hide_rank=true&bg_color=101529&title_color=5de7e0&text_color=b8c7e5&icon_color=bd9bff&border_color=344365" alt="GitHub statistics including pull requests and contributions">
+    <img width="400" src="https://github-readme-stats.vercel.app/api?username=Yuvraj-Singh-Negi&show_icons=true&hide_rank=true&bg_color=111315&title_color=c3c9d1&text_color=aeb6c0&icon_color=55baff&border_color=303438" alt="GitHub statistics including pull requests and contributions">
   </a>
-  <img width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuvraj-Singh-Negi&layout=compact&langs_count=8&bg_color=101529&title_color=5de7e0&text_color=b8c7e5&border_color=344365" alt="Language distribution across repositories">
+  <img width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuvraj-Singh-Negi&layout=compact&langs_count=8&bg_color=111315&title_color=c3c9d1&text_color=aeb6c0&border_color=303438" alt="Language distribution across repositories">
 </p>
 <p align="center">
-  <img width="500" src="https://streak-stats.demolab.com/?user=Yuvraj-Singh-Negi&background=101529&border=344365&stroke=344365&ring=5de7e0&fire=bd9bff&currStreakLabel=5de7e0&sideLabels=b8c7e5&currStreakNum=b8c7e5&sideNums=b8c7e5&dates=94a9d4" alt="GitHub contribution totals and streaks">
+  <img width="500" src="https://streak-stats.demolab.com/?user=Yuvraj-Singh-Negi&background=111315&border=303438&stroke=303438&ring=55baff&fire=9ba5b1&currStreakLabel=55baff&sideLabels=aeb6c0&currStreakNum=aeb6c0&sideNums=aeb6c0&dates=929ba6" alt="GitHub contribution totals and streaks">
 </p>
 
 ### Selected upstream pull requests
@@ -39,15 +39,15 @@
 ## Tools I build with
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-182842?style=flat-square&logo=typescript&logoColor=5de7e0" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-182842?style=flat-square&logo=react&logoColor=5de7e0" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-182842?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/Node.js-182842?style=flat-square&logo=nodedotjs&logoColor=86efac" alt="Node.js">
-  <img src="https://img.shields.io/badge/C%2B%2B-182842?style=flat-square&logo=cplusplus&logoColor=80aaff" alt="C++">
-  <img src="https://img.shields.io/badge/Kotlin-182842?style=flat-square&logo=kotlin&logoColor=bd9bff" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Python-182842?style=flat-square&logo=python&logoColor=ffd77a" alt="Python">
-  <img src="https://img.shields.io/badge/PostgreSQL-182842?style=flat-square&logo=postgresql&logoColor=80aaff" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Docker-182842?style=flat-square&logo=docker&logoColor=80aaff" alt="Docker">
+  <img src="https://img.shields.io/badge/TypeScript-1b1d20?style=flat-square&logo=typescript&logoColor=9ba5b1" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-1b1d20?style=flat-square&logo=react&logoColor=9ba5b1" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-1b1d20?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Node.js-1b1d20?style=flat-square&logo=nodedotjs&logoColor=9ba5b1" alt="Node.js">
+  <img src="https://img.shields.io/badge/C%2B%2B-1b1d20?style=flat-square&logo=cplusplus&logoColor=9ba5b1" alt="C++">
+  <img src="https://img.shields.io/badge/Kotlin-1b1d20?style=flat-square&logo=kotlin&logoColor=9ba5b1" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Python-1b1d20?style=flat-square&logo=python&logoColor=9ba5b1" alt="Python">
+  <img src="https://img.shields.io/badge/PostgreSQL-1b1d20?style=flat-square&logo=postgresql&logoColor=9ba5b1" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Docker-1b1d20?style=flat-square&logo=docker&logoColor=9ba5b1" alt="Docker">
 </p>
 
 ## What I'm exploring
