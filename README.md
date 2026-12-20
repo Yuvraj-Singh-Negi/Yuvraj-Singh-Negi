@@ -21,6 +21,8 @@
   <img src="https://img.shields.io/badge/React-182842?style=flat-square&logo=react&logoColor=5de7e0" alt="React">
   <img src="https://img.shields.io/badge/Next.js-182842?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
   <img src="https://img.shields.io/badge/Node.js-182842?style=flat-square&logo=nodedotjs&logoColor=86efac" alt="Node.js">
+  <img src="https://img.shields.io/badge/C%2B%2B-182842?style=flat-square&logo=cplusplus&logoColor=80aaff" alt="C++">
+  <img src="https://img.shields.io/badge/Kotlin-182842?style=flat-square&logo=kotlin&logoColor=bd9bff" alt="Kotlin">
   <img src="https://img.shields.io/badge/Python-182842?style=flat-square&logo=python&logoColor=ffd77a" alt="Python">
   <img src="https://img.shields.io/badge/PostgreSQL-182842?style=flat-square&logo=postgresql&logoColor=80aaff" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/Docker-182842?style=flat-square&logo=docker&logoColor=80aaff" alt="Docker">
@@ -28,6 +30,7 @@
 
 ## What I'm exploring
 
+- Disk-backed NoSQL storage in C++
 - AI agent tooling and reproducible runs
 - Full-stack products with thoughtful interfaces
 - Interactive learning experiences
