@@ -13,9 +13,9 @@
 
 <p align="center">
   <a href="https://github.com/Yuvraj-Singh-Negi">
-    <img width="440" src="https://github-readme-stats.vercel.app/api?username=Yuvraj-Singh-Negi&show_icons=true&hide_rank=true&bg_color=101529&title_color=5de7e0&text_color=b8c7e5&icon_color=bd9bff&border_color=344365" alt="GitHub statistics including pull requests and contributions">
+    <img width="400" src="https://github-readme-stats.vercel.app/api?username=Yuvraj-Singh-Negi&show_icons=true&hide_rank=true&bg_color=101529&title_color=5de7e0&text_color=b8c7e5&icon_color=bd9bff&border_color=344365" alt="GitHub statistics including pull requests and contributions">
   </a>
-  <img width="320" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuvraj-Singh-Negi&layout=compact&langs_count=8&bg_color=101529&title_color=5de7e0&text_color=b8c7e5&border_color=344365" alt="Language distribution across repositories">
+  <img width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuvraj-Singh-Negi&layout=compact&langs_count=8&bg_color=101529&title_color=5de7e0&text_color=b8c7e5&border_color=344365" alt="Language distribution across repositories">
 </p>
 <p align="center">
   <img width="500" src="https://streak-stats.demolab.com/?user=Yuvraj-Singh-Negi&background=101529&border=344365&stroke=344365&ring=5de7e0&fire=bd9bff&currStreakLabel=5de7e0&sideLabels=b8c7e5&currStreakNum=b8c7e5&sideNums=b8c7e5&dates=94a9d4" alt="GitHub contribution totals and streaks">
